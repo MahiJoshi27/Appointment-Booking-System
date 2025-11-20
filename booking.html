@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Book Appointment — CrowdCare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container header-inner">
+      <div class="brand-wrap">
+        <h1 class="brand"><a href="index.html">CrowdCare</a></h1>
+      </div>
+
+      <div class="header-actions">
+        <button id="themeToggleHeader" class="btn small">Dark</button>
+        <a href="index.html" class="btn">Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container booking-page">
+    <section class="left-panel">
+      <div class="card form-card">
+        <h2>Book Your Appointment</h2>
+
+        <form id="bookingForm" autocomplete="off">
+          <div class="row">
+            <div class="col">
+              <label for="name">Full Name</label>
+              <input id="name" name="name" placeholder="e.g. Aisha Khan" required />
+            </div>
+            <div class="col">
+              <label for="age">Age</label>
+              <input id="age" name="age" type="number" min="0" placeholder="e.g. 28" />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="e.g. aisha@mail.com" />
+            </div>
+            <div class="col">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" placeholder="e.g. +91 9xxxxxxxxx" />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col">
+              <label for="service">Service</label>
+              <select id="service" name="service" required>
+                <option value="">Choose Service</option>
+                <option>General Checkup</option>
+                <option>Blood Test</option>
+                <option>Eye Consultation</option>
+                <option>Vaccination</option>
+              </select>
+            </div>
+
+            <div class="col">
+              <label for="date">Date</label>
+              <input id="date" name="date" type="date" required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col">
+              <label for="time">Time</label>
+              <select id="time" name="time" required>
+                <option value="">Choose Time</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM</option>
+                <option>02:00 PM</option>
+                <option>03:00 PM</option>
+              </select>
+            </div>
+
+            <div class="col">
+              <label for="notes">Notes</label>
+              <input id="notes" name="notes" placeholder="Any additional info (optional)" />
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button id="saveBtn" class="btn primary" type="submit">Confirm Booking</button>
+            <button id="resetBtn" class="btn" type="button">Reset</button>
+            <div id="draftNote" class="small-note"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <aside class="right-panel">
+      <div class="card preview-card">
+        <h3>Live Preview</h3>
+        <div id="livePreview" class="preview-area">
+          <p class="muted">Fill the form to see appointment preview.</p>
+        </div>
+      </div>
+
+      <div class="card manage-card">
+        <div class="manage-header">
+          <h3>Saved Appointments</h3>
+          <input id="searchInput" class="search" placeholder="Search by name / email / id / date" />
+        </div>
+
+        <div id="appointmentsList" class="appointments-list">
+          <p class="muted">No saved appointments yet.</p>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© CrowdCare</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Confirmation — CrowdCare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container header-inner">
+      <div class="brand-wrap">
+        <h1 class="brand"><a href="index.html">CrowdCare</a></h1>
+      </div>
+      <div class="header-actions">
+        <a href="booking.html" class="btn">Book another</a>
+        <a href="index.html" class="btn">Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container confirm-page">
+    <section class="ticket-card card">
+      <h2>Appointment Confirmed</h2>
+      <div id="ticketContent" class="ticket-content">
+        <p class="muted">Loading booking details...</p>
+      </div>
+
+      <div class="ticket-actions" style="margin-top:18px">
+        <button id="printBtn" class="btn">Print / Save</button>
+        <a href="booking.html" class="btn">Back to Bookings</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© CrowdCare</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
